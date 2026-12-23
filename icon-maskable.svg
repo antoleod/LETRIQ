@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="LETRIQ">
+  <!-- Full-bleed background; the mark stays inside the 80% safe zone. -->
+  <rect width="512" height="512" fill="#5145e5" />
+  <g transform="translate(130 130) scale(10.5)">
+    <g fill="#fff"><circle cx="4.5" cy="4.5" r="2.3" /><circle cx="12" cy="4.5" r="2.3" /><circle cx="4.5" cy="12" r="2.3" /><circle cx="19.5" cy="12" r="2.3" /><circle cx="12" cy="19.5" r="2.3" /><circle cx="19.5" cy="19.5" r="2.3" /></g>
+    <path d="M4.5 19.5 19.5 4.5" fill="none" stroke="#ffb02e" stroke-width="4.6" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=yes"
+    />
+    <meta name="description" content="LETRIQ — a multilingual puzzle and memory game. Find. Think. Master." />
+    <meta name="theme-color" content="#5145e5" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" href="./favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="./favicon-16.png" sizes="16x16" type="image/png" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <!-- iOS (Safari) ignores SVG icons and paints transparent corners black,
+         so ship flattened PNG touch icons at every size iOS looks for. -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon-180.png" />
+    <link rel="apple-touch-icon" sizes="167x167" href="./apple-touch-icon-167.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="./apple-touch-icon-152.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="./apple-touch-icon-120.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="LETRIQ" />
+    <link rel="apple-touch-startup-image" href="./apple-touch-startup-image.png" />
+    <link rel="apple-touch-startup-image" href="./apple-touch-startup-image-iphone.png" />
+    <title>LETRIQ</title>
+    <script>
+      // Before the first paint, so a dark phone never flashes white.
+      if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'dark';
+    </script>
+    <script type="module" crossorigin src="./assets/index-WBdrEtuW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CUkqTFy-.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
